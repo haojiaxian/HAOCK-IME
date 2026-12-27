@@ -161,11 +161,12 @@
       </a>
     </div>
     <p class="meta"><b>Windows 7 / 10 / 11</b> · 不写系统盘 · 无需管理员 · 无捆绑</p>
-    <p class="mirror">下载慢就换线路：
-      <a href="#" data-m="ghproxy">加速①</a>
-      <a href="#" data-m="ghproxynet">加速②</a>
-      <a href="#" data-m="ghproxyorg">加速③</a>
+    <p class="mirror">下载时浏览器提示「不常见的文件」点保留即可。线路：
+      <a href="#" data-m="ghproxy">ghproxy.net</a>
+      <a href="#" data-m="ghproxynet">gh-proxy.org</a>
+      <a href="#" data-m="ghproxyorg">gh-proxy.com</a>
       <a href="#" data-m="direct">官方直连</a>
+      <span id="lineTip"></span>
     </p>
 
     <div class="shot">
@@ -265,6 +266,8 @@
       document.getElementById("dlPack2").href = HAOCK_LINK("pack", line);
       document.querySelectorAll(".mirror a").forEach(function(x){x.style.color="#8ea6c4";x.style.borderBottomColor="transparent"});
       a.style.color="#4ef0a4";a.style.borderBottomColor="rgba(78,240,164,.6)";
+      var tip = document.getElementById("lineTip");
+      if (tip) { tip.textContent = " 已切到 " + a.textContent; tip.style.color = "#4ef0a4"; };
     });
   });
 })();
