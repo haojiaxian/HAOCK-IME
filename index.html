@@ -148,15 +148,15 @@
   </div>
 
   <div class="hero">
-    <div class="pill"><i></i>v1.0.0 · 已发布 · 3.4 MB 安装包</div>
+    <div class="pill"><i></i>v1.1.0 · 已发布 · 4.0 MB 安装包</div>
     <h1>HAOCK 输入法主题<br><span>蓝色渐变绿</span></h1>
-    <p class="sub">从深蓝一路渐到青绿，键帽是半透明白玻璃，回车键用蓝绿实色高亮。26 键 1080 宽整套素材，外加 34 张可单独导入的透明底按键。</p>
+    <p class="sub">从深蓝一路渐到青绿，键帽是半透明白玻璃，回车键用蓝绿实色高亮。26 键 1080 宽整套素材，外加 34 张可单独导入的透明底按键；v1.1.0 又加了像搜狗那样的 PC 候选条，1440×176、真透明通道。</p>
 
     <div class="btns">
-      <a class="btn primary" id="dlSetup" href="https://ghproxy.net/https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.0.0/HAOCK-IME-Setup-v1.0.0.exe">
+      <a class="btn primary" id="dlSetup" href="https://ghproxy.net/https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.1.0/HAOCK-IME-Setup-v1.1.0.exe">
         ⬇ 下载安装包（Windows）
       </a>
-      <a class="btn ghost" id="dlPack" href="https://ghproxy.net/https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.0.0/HAOCK-IME-Theme-v1.0.0.zip">
+      <a class="btn ghost" id="dlPack" href="https://ghproxy.net/https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.1.0/HAOCK-IME-Theme-v1.1.0.zip">
         下载素材包（zip）
       </a>
     </div>
@@ -200,14 +200,27 @@
     <div class="panel">
       <div class="dl">
         <div class="ic">EXE</div>
-        <div class="tx"><b>HAOCK 输入法主题 安装包</b><span>v1.0.0 · 3.4 MB · Windows</span></div>
-        <a class="go" id="dlSetup2" href="https://ghproxy.net/https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.0.0/HAOCK-IME-Setup-v1.0.0.exe">下载</a>
+        <div class="tx"><b>HAOCK 输入法主题 安装包</b><span>v1.1.0 · 4.0 MB · Windows</span></div>
+        <a class="go" id="dlSetup2" href="https://ghproxy.net/https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.1.0/HAOCK-IME-Setup-v1.1.0.exe">下载</a>
       </div>
       <div class="dl">
         <div class="ic">ZIP</div>
-        <div class="tx"><b>主题素材包</b><span>v1.0.0 · 3.4 MB · 图片＋脚本</span></div>
-        <a class="go" id="dlPack2" href="https://ghproxy.net/https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.0.0/HAOCK-IME-Theme-v1.0.0.zip">下载</a>
+        <div class="tx"><b>主题素材包</b><span>v1.1.0 · 4.0 MB · 图片＋脚本</span></div>
+        <a class="go" id="dlPack2" href="https://ghproxy.net/https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.1.0/HAOCK-IME-Theme-v1.1.0.zip">下载</a>
       </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>PC 候选条（像搜狗那样）</h2>
+    <p class="lead">1440×176 的候选条：7 个候选＋序号＋翻页、表情、更多，蓝到绿渐变，而且是半透明玻璃——圆角外面完全透明，条体能透出底下的壁纸。</p>
+    <div class="shot">
+      <img src="pc-candbar.png" alt="HAOCK PC 候选条：上为叠加壁纸，下为透明通道">
+    </div>
+    <div class="grid" style="margin-top:16px">
+      <div class="card"><div class="dot"></div><h3>真透明通道</h3><p>PNG RGBA，圆角外 alpha=0；条体 77% 不透明，另有 59% 的更透版可选。</p></div>
+      <div class="card"><div class="dot"></div><h3>可直接进皮肤编辑器</h3><p>候选条背景、选中高亮块、状态栏底图、4 个图标都单独拆开给了。</p></div>
+      <div class="card"><div class="dot"></div><h3>还有 2 倍图</h3><p>2880×352 高清版，放到高分屏或放大使用都不糊。</p></div>
     </div>
   </section>
 
@@ -242,10 +255,10 @@
 
 <script>
 (function(){
-  var BASE = "https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.0.0/";
+  var BASE = "https://github.com/haojiaxian/HAOCK-IME/releases/download/v1.1.0/";
   var FILES = {
-    setup: "HAOCK-IME-Setup-v1.0.0.exe",
-    pack: "HAOCK-IME-Theme-v1.0.0.zip"
+    setup: "HAOCK-IME-Setup-v1.1.0.exe",
+    pack: "HAOCK-IME-Theme-v1.1.0.zip"
   };
   var LINES = {
     ghproxy:    function(u){return "https://ghproxy.net/" + u},
